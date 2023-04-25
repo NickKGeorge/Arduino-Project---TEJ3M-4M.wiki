@@ -1,1 +1,0 @@
-![](https://mail.google.com/mail/u/0?ui=2&ik=b96a4622ec&attid=0.1&permmsgid=msg-f:1764154435906889289&th=187b891cd128e649&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ82_LuVXgkyrIQYQz63zojHBNpRDH0QvC0qXZwB33S7hkkeqNG5CXJ4aaCGl9WSnTab_bFQV5B7K2kZEuqa0gDBnuEMqM3AnLUFUO_QfWScbWSM8Xa4zJ2NuLk&disp=emb&realattid=41b248f038582177_0.1.1)
